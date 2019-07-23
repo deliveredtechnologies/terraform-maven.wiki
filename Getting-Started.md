@@ -1,6 +1,6 @@
 # Starting with the tf-s3 Example
 
-1. Clone the [terraform-maven](../../) project and checkout the `master` branch.
+1. Clone the [terraform-maven](../) project and checkout the `master` branch.
 
 2. Navigate to the `examples/tf-s3` directory.
 
