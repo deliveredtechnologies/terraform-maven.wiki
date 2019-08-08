@@ -1,10 +1,12 @@
-# Starting with the tf-s3 Example
+# Starting with the tf-s3-archetype
 
-1. Clone the [terraform-maven](../) project and checkout the `master` branch.
+1. From the command line, run `mvn archetype:generate -DarchetypeGroupId=com.deliveredtechnologies -DarchetypeArtifactId="tf-s3-archetype" -DarchetypeVersion=0.5.2`
 
-2. Navigate to the `examples/tf-s3` directory.
+2. Enter `com.example` for the group id, `tf-s3-project` for the artifact id and `0.1-SNAPSHOT` for the version.
 
-3. Notice that the directory structure conforms to the standard Maven project structure.
+3. Navigate into the `tf-s3-project` directory that was just created.
+
+5. Notice that the directory structure conforms to the standard Maven project structure.
   * src - all the source files
     * main - the main source files
       * tf - the Terrform language files
@@ -13,17 +15,17 @@
     * test - contains the test source files
       * groovy - the Groovy Spock tests 
 
-4. Run the included tests and install the maven artifact in your local maven repository by typing `mvn install` from the `examples/tf-s3` directory. It will take a few minutes.
+6. Run the included tests and install the maven artifact in your local maven repository by typing `mvn install` from the `examples/tf-s3` directory. It will take a few minutes.
 
 _**Note: Step 4 assumes that you have already [configured your AWS credentials](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html)_
 
-5. Run a plan on the s3 module by typing `tf:plan -DtfRootModuleDir=s3`
+7. Run a plan on the s3 module by typing `tf:plan -DtfRootModuleDir=s3`
 
-6. Apply the s3 Terraform config by typing `tf:apply -DtfRootModuleDir=s3`
+8. Apply the s3 Terraform config by typing `tf:apply -DtfRootModuleDir=s3`
 
-7. Destroy the s3 bucket you just configured in step 6 by typing `tf:destroy -DtfRootModuleDir=s3`
+9. Destroy the s3 bucket you just configured in step 6 by typing `tf:destroy -DtfRootModuleDir=s3`
 
-# Starting a New Project from Scratch
+# Starting a New Project from Scratch Without using a Generated Archetype
 
 1. Create a folder with the same name of your project (e.g. tf-mvn-project)
 
